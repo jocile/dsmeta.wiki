@@ -11,3 +11,6 @@ Dsmeta is a sales consultation app, in which you can search for sales in a given
 * SMS integration
 * Cloud deployment with CI/CD
 
+## Screenshot
+![Search container](https://user-images.githubusercontent.com/45495068/178110699-77ee8935-3a11-4daa-a0f0-906a4cc68a5b.png)
+
