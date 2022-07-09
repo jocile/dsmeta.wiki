@@ -1,3 +1,8 @@
+## :bento: App resources
+:link: @devsuperior event page: https://devsuperior.com.br/evento-sds \
+:art:  Figma frontend: https://www.figma.com/file/EN1zFtk4eY3Jgmpgi9YaMG/DSMeta1 \
+:film_projector: @devsuperior course lessons: https://www.youtube.com/c/DevSuperior
+
 ## :rocket: Technologies
 The following tools were used in this project:
 
@@ -37,5 +42,3 @@ The following tools were used in this project:
   - :link: [Upgrading React Router](https://reactrouter.com/docs/en/v6/upgrading/reach);
   - :link: [Styled components in React](https://styled-components.com/docs/basics);
 - :link: [TypeScript Documentation](https://www.typescriptlang.org/docs/);
-
-Event page: https://devsuperior.com.br/evento-sds
