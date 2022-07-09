@@ -1,7 +1,7 @@
 ## :bento: App resources
-:link: @devsuperior event page: https://devsuperior.com.br/evento-sds \
-:art:  Figma frontend: https://www.figma.com/file/EN1zFtk4eY3Jgmpgi9YaMG/DSMeta1 \
-:film_projector: @devsuperior course lessons: https://www.youtube.com/c/DevSuperior
+:link: [@devsuperior](https://github.com/devsuperior/) [event page](https://devsuperior.com.br/evento-sds) \
+:art:  [Figma frontend](https://www.figma.com/file/EN1zFtk4eY3Jgmpgi9YaMG/DSMeta1) \
+:film_projector: [Devsuperior course lessons](https://www.youtube.com/c/DevSuperior)
 
 ## :rocket: Technologies
 The following tools were used in this project:
