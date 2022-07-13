@@ -1,60 +1,29 @@
-## Necessary tools
+## :white_check_mark: Requirements
 
-* Curl \
-`sudo apt-get install -y curl`
-* Git  \
-`sudo apt-get install -y git`
-* Java JDK 17  \
-`sudo apt install openjdk-17-jdk`
-* Maven       \
- `sudo apt-get install maven`
+* Git 
+* Java JDK 17 
+* Maven 
 * [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
 * [NodeJS 16.x](https://nodejs.org/en/download/)
-* Yarn \
- `curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash -`\
- `sudo apt-get install nodejs`
+* Yarn 
 
-## Create ReactJS project
+> See [installations guide](https://github.com/devsuperior/sds-dsmeta/tree/main/_instalacao)
 
-`yarn create vite frontend --template react-ts`
+## :checkered_flag: Starting
 
-:memo: [Datepicker](https://github.com/Hacker0x01/react-datepicker)
+```bash
+# Clone this project
+$ git clone https://github.com/jocile/dsmeta
 
-`yarn add react-datepicker@4.8.0 @types/react-datepicker@4.4.2`
+# Access
+$ cd dsmeta/frontend
 
-```
-import DatePicker from "react-datepicker";
-import "react-datepicker/dist/react-datepicker.css";
-```
+# Install dependencies
+$ yarn
 
-```
-<DatePicker
-    selected={new Date()}
-    onChange={(date: Date) => {}}
-    className="dsmeta-form-control"
-    dateFormat="dd/MM/yyyy"
-/>
+# Run the project frontend
+$ yarn dev
 ```
 
-> React Hook useState to keep date state
-
-`const date = new Date(new Date().setDate(new Date().getDate() - 365));`
-
-## Create Spring Boot project
-
-Create Spring Boot project in Spring Initializr with the following dependencies:
-* Web
-* JPA
-* H2
-* Security
-
-Adjust in the pom.xml file:
-
-```
-<plugin>
-	<groupId>org.apache.maven.plugins</groupId>
-	<artifactId>maven-resources-plugin</artifactId>
-	<version>3.1.0</version><!--$NO-MVN-MAN-VER$ -->
-</plugin>
-```
+> The local frontend server will initialize in the browser: <http://localhost:3000>\
 
