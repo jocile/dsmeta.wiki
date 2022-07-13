@@ -2,7 +2,11 @@
 :link: [@devsuperior event Github](https://github.com/devsuperior/sds-dsmeta) | [Page](https://devsuperior.com.br/evento-sds) |
 [Discord](https://discord.gg/Gj4yyp5Kcn) |
 [Instagram](https://instagram.com/devsuperior.ig) \
-:art:  [Figma frontend](https://www.figma.com/file/EN1zFtk4eY3Jgmpgi9YaMG/DSMeta1) \
+:art: [Figma frontend](https://www.figma.com/file/EN1zFtk4eY3Jgmpgi9YaMG/DSMeta1) \
+:art: [Figma frontend](https://www.figma.com/file/Yu2RHFmirHQ4BIVZM2XxY6/DSMeta2) \
+:art: [Figma frontend](https://www.figma.com/file/PehiT8Dw4Lv5ioTSULZeRI/DSMeta3) \
+:film_projector: [Postman](https://youtu.be/CWKLVapcnCU) \
+:film_projector: [Heroku CLI](https://youtu.be/70LUh5KNaEk) \
 :film_projector: [Devsuperior course lessons](https://www.youtube.com/c/DevSuperior)
 
 ## :rocket: Technologies
