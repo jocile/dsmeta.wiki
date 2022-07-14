@@ -11,19 +11,28 @@
 
 ## :checkered_flag: Starting
 
-```bash
-# Clone this project
-$ git clone https://github.com/jocile/dsmeta
+* Clone this project\
+`git clone https://github.com/jocile/dsmeta`
 
-# Access
-$ cd dsmeta/frontend
+### Access Front-end
 
-# Install dependencies
-$ yarn
+1 Access the terminal\
+`cd dsmeta/frontend`
 
-# Run the project frontend
-$ yarn dev
-```
+2 Install dependencies\
+`yarn`
 
-> The local frontend server will initialize in the browser: <http://localhost:3000>\
+3 Run the project front-end\
+`yarn dev`
 
+> The local frontend server will initialize in the browser: <http://localhost:3000>
+
+## Access Back-end
+
+1 Access the terminal\
+`cd catalog/backend`
+
+2 Run the project backend\
+`./mvnw spring-boot:run`
+
+> and in-memory H2 database will be initialized in http://localhost:8080/h2-console
