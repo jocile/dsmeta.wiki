@@ -3,6 +3,16 @@ Welcome to the dsmeta wiki!
 ## :dart: About
 Dsmeta is a sales consultation app, in which you can search for sales in a given date range, and you can notify the best sellers via SMS. Let's build the back end with Java and Spring, and the front end with React.
 
+## :construction_worker_man: Status
+
+The cloud backend can be accessed at the address:\
+<https://dsmeta-jocile.herokuapp.com/sales>
+
+The end point filter by minimum date and maximum date:\
+<https://dsmeta-jocile.herokuapp.com/sales?minDate=2021-02-02&maxDate=2022-04-04>
+
+:construction: The front-end under construction
+
 ## :sparkles: Features
 * REST API with Java and Spring Boot
 * Database with ORM
